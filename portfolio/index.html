@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">	
+<title>Esteban Salas | Portfolio</title>
+<link rel="stylesheet" href="style.css">	
+</head>
+
+<body>
+<header>
+ <div class="logo">
+    <img src="images/logo.png" alt="Esteban Salas logo">
+    <span class="logo-name">ESTEBAN<br>SALAS</span>
+</div>
+  <nav><a href="index.html">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section id="home">
+    <div class="hero-visual">
+        <div class="hero-photo">
+            <img src="images/profile.png" alt="Esteban Salas">
+        </div>
+
+        <img src="images/ai.png" class="floating-icon illustrator" alt="Illustrator">
+
+        <img src="images/ps.png" class="floating-icon photoshop" alt="Photoshop">
+
+        <img src="images/dw.png" class="floating-icon dreamweaver" alt="Dreamweaver">
+
+        <img src="images/f.png" class="floating-icon figma" alt="Figma">
+
+        <img src="images/id.png" class="floating-icon indesign" alt="InDesign">
+    </div>
+
+    <div id="about" class="about-text">
+        <span class="hero-label">HELLO, I'M ESTEBAN</span>
+        <h2>About me.</h2>
+        <h3>Graphic Designer</h3>
+        <p>I'm a graphic design student passionate about creating visual identities and meaningful design experiences. My interests include branding, typography, packaging, and digital design. I enjoy exploring creative ideas and transforming them into visually engaging projects.</p>
+
+        <a href="#projects" class="work-button">View my work</a>
+    </div>
+</section>
+  <div class="marquee">
+    <div class="marquee-track">
+	<div class="marquee-content">
+              <span>CREATIVE THINKING</span>
+            <span class="marquee-symbol">✳</span>
+            <span>VISUAL DESIGN</span>
+            <span class="marquee-symbol">✳</span>
+            <span>CREATIVE THINKING</span>
+            <span class="marquee-symbol">✳</span>
+            <span>VISUAL DESIGN</span>
+            <span class="marquee-symbol">✳</span>
+        </div>
+
+  
+        <div class="marquee-content" aria-hidden="true">
+            <span>CREATIVE THINKING</span>
+            <span class="marquee-symbol">✳</span>
+            <span>VISUAL DESIGN</span>
+            <span class="marquee-symbol">✳</span>
+            <span>CREATIVE THINKING</span>
+            <span class="marquee-symbol">✳</span>
+            <span>VISUAL DESIGN</span>
+            <span class="marquee-symbol">✳</span>
+        </div>
+	</div>
+ </div>
+  <section id="projects">
+    <h2>Explore my Work</h2>
+
+    <div class="projects-grids">
+
+        <div class="category-card">
+            <a href="packagingdesign.html">
+                <div class="category-image">
+                    <img src="images/packaging-cover.png" alt="Packaging Design">
+                </div>
+                
+            </a>
+        </div>
+
+        <div class="category-card">
+            <a href="editorialdesign.html">
+                <div class="category-image">
+                    <img src="images/editorial-cover.png" alt="Editorial Design">
+                </div>
+                
+            </a>
+        </div>
+
+        <div class="category-card">
+            <a href="photography.html">
+                <div class="category-image">
+                    <img src="images/photography-cover.png" alt="Photography">
+                </div>
+                
+            </a>
+        </div>
+
+        <div class="category-card">
+            <a href="uxuidesign.html">
+                <div class="category-image">
+                    <img src="images/uxui-cover.png" alt="UX/UI Design">
+                </div>
+                
+            </a>
+        </div>
+
+    </div>
+</section>
+  <section id="contact">
+
+    <div class="contact-info">
+        <span>GET IN TOUCH</span>
+        <h2>Let's work together.</h2>
+        <p>Have a project in mind? Let's connect and create something meaningful together.</p>
+        <a href="mailto:estebanlui79511@gmail.com">
+            estebanlui79511@gmail.com
+        </a>
+    </div>
+
+    <form class="contact-form" action="https://formspree.io/f/TU_ID" method="POST">
+
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Full name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Your email" required>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="Project inquiry" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+
+        <button type="submit">Send Message &#8599;</button>
+
+    </form>
+
+</section>
+</main>
+<footer>
+	 <div class="footer-logo">
+        <img src="images/logo.png" alt="Esteban Salas logo">
+    </div>
+
+    <p>© 2026 Esteban Salas. All rights reserved.</p>
+
+    <div class="footer-social">
+        <a href="https://www.linkedin.com/in/esteban-salas-guzman-943aa421a/">LinkedIn</a>
+        <a href="https://www.behance.net/estebansalasg1" target="_blank">Behance</a>
+    </div>
+	</footer>
+	<script>
+document.querySelectorAll('.floating-icon').forEach(icon => {
+    const original = getComputedStyle(icon).transform;
+
+    icon.addEventListener('mousemove', e => {
+        const rect = icon.getBoundingClientRect();
+        const x = (e.clientX - rect.left - rect.width / 2) * 0.4;
+        const y = (e.clientY - rect.top - rect.height / 2) * 0.4;
+
+       icon.style.transform = `translate(${x}px, ${y}px) ${original} scale(1.15)`;
+    });
+
+    icon.addEventListener('mouseleave', () => {
+        icon.style.transform = '';
+    });
+});
+</script>
+</body>
+</html>
