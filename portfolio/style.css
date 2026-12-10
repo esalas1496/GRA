@@ -576,6 +576,7 @@ footer p {
     .category-intro h1 {
         font-size: 48px;
     }
+}
 .coming-soon {
     text-align: center;
     padding: 80px 20px;
@@ -591,14 +592,13 @@ footer p {
     color: #ECE6DB;
     margin: 0 0 20px;
 }
-
 .coming-soon p {
     font-family: 'Inter', sans-serif;
     font-size: 18px;
     color: #BDB8B0;
     line-height: 1.7;
 }
-}
+
 @media (max-width: 767px) {
 
     header {
