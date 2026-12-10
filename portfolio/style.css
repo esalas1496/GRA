@@ -638,6 +638,7 @@ footer p {
         width: 65%;
         max-width: 250px;
         height: 320px;
+		background-color: #ECE6DB;
     }
 
     .floating-icon {
